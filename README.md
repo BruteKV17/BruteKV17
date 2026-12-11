@@ -33,7 +33,7 @@ My projects are on GitHub — check them here:
 
 > Tip: Pin your best 4–6 repos on your profile for a clean “aligned” look.
 
-## Skills (edit as you like)
+## Skills
 <p>
   <img src="https://img.shields.io/badge/Programming-000?style=for-the-badge" />
   <img src="https://img.shields.io/badge/DSA-000?style=for-the-badge" />
